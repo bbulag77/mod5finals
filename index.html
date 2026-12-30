@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Module 5 Project</title>
+    
+    
+    <link rel="icon" type="image/svg+xml" href="/movieicon.svg">
+  
+
+    <link rel="stylesheet" href="style.css">    
+    <script src="index.js"></script>
+</head> 
+
+<body>
+
+    <section id="logoexit">
+        <div class="container">
+            <div class="hrow">
+                <div class="logex"> 
+                    <img class="logopic" src="assets/movieicon.svg" alt="Logo">    
+                </div>
+                <div class="butexit">
+                    <button class="exit-btn" onclick="closeWindow()">X</button>
+                </div>
+            </div>
+        </div>   
+    </section>
+
+    <section id="headings" class="Headings">
+        <div class="container">
+            <div class="row">
+              <div class="headers">
+                <div class="heading1">
+                  <h1>Movies and Television Shows Review</h1>
+                </div>
+                <div class="heading2">
+                  <h2>An information service that provides artwork, 
+                      cast lists, and streaming availability for films and television shows.</h2>
+                </div>              
+              </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="parmsect" class="parmsect">
+        <div class="container">
+            <div class="row">
+              <div class="parbut__area">
+                  <div class="form__area">
+	                    <div class="form__item">
+                        <label class="form__item--label">Title</label>
+                        <input type="text"  class="input__title" name="title" id="input__title" ></input>
+                      </div>
+                      <p class="filler__fld--text">Or</p>
+                      <div class="form__item">
+                        <label class="form__item--label">IMDb ID</label>
+                        <input type="text"  class="input__imdbid" name="imdbid" id="input__imdbid" ></input>
+                      </div>
+                  </div>
+                  <div class="subrej__buttons">
+                    <button id="contact__submit" class="send-button"
+                        onclick="handleSubmit()">
+                          Submit 
+                    </button>
+                      <button id="param__reject" class="send-button"
+                        onclick="handleReset()">
+                          Reset
+                      </button>
+                  </div> 
+              </div>  
+            </div>
+        </div>
+    </section>
+
+    <section id="results" class="Results">
+        <div class="container">
+          <div class="row">
+            <div class="view__area">
+              <div class="view__filter">
+                <label for="filter">Filter by:</label>
+                <select name="filter" id="filter" onchange="filterViews(event)">
+                  <option value="" disabled selected>Sort</option>
+                  <option value="A_TO_Z">Alphabetical Ascending</option>
+                  <option value="Z_TO_A">Alphabetical Descending</option>
+                </select>
+              </div>
+
+              <div class="scrnarea">
+              
+  
+
+
+              </div>
+
+           </div>  
+        </div>
+      </div>
+    </section> 
+
+    <footer>
+        <div class="container">
+          <div class="row">
+            <div class="disclaimer__area">
+
+              <div class="disclaimer">
+                <p>Disclaimer: This is a demo website for educational purposes only.</p>
+              </div>
+              <div class="copyright">
+                <p>Copyright &copy; 2026. All rights reserved.</p>
+              </div>
+
+              
+            </div>
+          </div> 
+        </div>
+    </footer>
+</body>
+</html>
